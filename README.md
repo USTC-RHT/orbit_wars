@@ -1,8 +1,6 @@
 # RL Agent
 
-这是一个面向 Orbit Wars 的 PPO 强化学习 agent。它没有直接套 SB3，
-但训练结构刻意整理成类似 SB3 的风格：先收集 rollout，再计算 GAE，
-最后用 PPO clipped loss 做多轮 minibatch 更新。
+这是一个面向 Orbit Wars 的 PPO 强化学习 agent。
 
 核心设计：
 
